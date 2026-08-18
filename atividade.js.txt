@@ -1,0 +1,11 @@
+use("bd3-atv1");
+
+db.alunos.insertMany([
+  {
+    nome: "João",
+    idade: 18,
+    curso: "Desenvolvimento de Sistemas"
+  }
+]);
+
+db.alunos.find();
